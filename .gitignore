@@ -1,0 +1,45 @@
+# Private keys — never commit
+*.pem
+*.key
+*.pub
+id_rsa
+id_rsa.pub
+
+# Kubeconfig — contains cluster credentials
+kubeconfig
+admin.conf
+*.kubeconfig
+.kube/
+
+# Terraform state (for Phase 4)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+
+# Ansible (for Phase 3)
+*.retry
+inventory/hosts.ini
+
+# Environment / secrets
+.env
+.env.*
+secrets/
+*.secret
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# AWS credentials (should never be here, but safety net)
+.aws/
+credentials
